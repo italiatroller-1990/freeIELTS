@@ -1,0 +1,8 @@
+node_modules
+.svelte-kit
+.wrangler
+.cloudflare
+build
+coverage
+package-lock.json
+LICENSE
